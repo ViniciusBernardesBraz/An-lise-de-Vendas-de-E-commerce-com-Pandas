@@ -16,4 +16,4 @@ Contém informações sobre pedidos: cliente, produto, categoria, quantidade, pr
 ## Tecnologias
 - Python
 - Pandas
-- Jupyter Notebook
+  
